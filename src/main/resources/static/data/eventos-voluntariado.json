@@ -1,0 +1,131 @@
+
+[
+    {
+        "id": 1,
+        "categoria": "Adoção",
+        "titulo": "Feira de Adoção: Um Novo Começo",
+        "chamada": "Ajude cães e gatos a encontrarem uma família.",
+        "descricao": "Uma manhã dedicada à aproximação entre animais resgatados e pessoas interessadas em oferecer um novo lar.",
+        "imagem": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1200",
+        "data": "2027-01-16",
+        "horario": "09:00 às 13:00",
+        "local": "Praça da Comunidade",
+        "detalhes": [
+            "Os voluntários poderão auxiliar na recepção dos visitantes, organização do espaço, orientação sobre adoção responsável e acompanhamento dos animais durante a feira.",
+            "Não é necessário ter experiência anterior. A equipe responsável apresentará as orientações antes do início da atividade.",
+            "Recomendamos o uso de roupas confortáveis e a chegada com alguns minutos de antecedência."
+        ]
+    },
+    {
+        "id": 2,
+        "categoria": "Arrecadação",
+        "titulo": "Campanha de Arrecadação de Ração",
+        "chamada": "Uma pequena doação pode fazer uma grande diferença.",
+        "descricao": "Participe de uma ação para arrecadar alimentos destinados a animais acolhidos por instituições de proteção.",
+        "imagem": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=1200",
+        "data": "2027-01-23",
+        "horario": "10:00 às 14:00",
+        "local": "Centro Comunitário",
+        "detalhes": [
+            "A atividade envolve receber doações, organizar os alimentos arrecadados e registrar os itens recebidos.",
+            "Os materiais serão posteriormente encaminhados às organizações participantes da campanha.",
+            "É uma oportunidade para quem gosta de organização e deseja colaborar com a proteção animal."
+        ]
+    },
+    {
+        "id": 3,
+        "categoria": "Cuidados",
+        "titulo": "Mutirão de Cuidados e Bem-Estar",
+        "chamada": "Um ambiente limpo e acolhedor também é uma forma de proteção.",
+        "descricao": "Uma ação coletiva para colaborar com a organização e o bem-estar dos animais acolhidos.",
+        "imagem": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1200",
+        "data": "2027-01-30",
+        "horario": "08:00 às 12:00",
+        "local": "Espaço Parceiro de Acolhimento",
+        "detalhes": [
+            "Os voluntários poderão ajudar na organização dos espaços, higienização de materiais e preparação de ambientes de descanso.",
+            "Todas as atividades serão orientadas pela equipe responsável pelo local.",
+            "O contato direto com os animais será realizado somente quando autorizado e de acordo com as orientações da equipe."
+        ]
+    },
+    {
+        "id": 4,
+        "categoria": "Conscientização",
+        "titulo": "Ação Educativa: Proteção Animal",
+        "chamada": "Compartilhar conhecimento também salva vidas.",
+        "descricao": "Uma atividade de conscientização para conversar com a comunidade sobre adoção responsável e combate ao abandono.",
+        "imagem": "https://www.petz.com.br/blog/wp-content/uploads/2020/07/animais-domesticos-pet.jpg",
+        "data": "2027-02-06",
+        "horario": "14:00 às 17:00",
+        "local": "Parque Municipal",
+        "detalhes": [
+            "A atividade contará com materiais informativos e conversas com visitantes sobre responsabilidade, prevenção e proteção animal.",
+            "Os voluntários poderão auxiliar na distribuição de materiais, organização do espaço e orientação dos participantes.",
+            "É uma boa oportunidade para quem gosta de conversar e compartilhar informações."
+        ]
+    },
+    {
+        "id": 5,
+        "categoria": "Adoção",
+        "titulo": "Encontro de Adoção Responsável",
+        "chamada": "Ajude a aproximar animais de suas futuras famílias.",
+        "descricao": "Um encontro para apresentar animais disponíveis para adoção e orientar interessados sobre os cuidados necessários.",
+        "imagem": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=1200",
+        "data": "2027-02-13",
+        "horario": "09:00 às 12:00",
+        "local": "Espaço de Eventos Comunitário",
+        "detalhes": [
+            "Os voluntários poderão auxiliar na recepção dos visitantes e na organização das atividades.",
+            "A equipe responsável explicará como funciona o processo de adoção e quais informações devem ser compartilhadas com os interessados.",
+            "O objetivo é incentivar decisões conscientes e aproximar animais de famílias preparadas para recebê-los."
+        ]
+    },
+    {
+        "id": 6,
+        "categoria": "Arrecadação",
+        "titulo": "Campanha de Inverno: Aqueça uma Vida",
+        "chamada": "Conforto e acolhimento fazem diferença nos dias frios.",
+        "descricao": "Uma campanha para reunir mantas, cobertores e outros itens adequados para animais em situação de vulnerabilidade.",
+        "imagem": "https://http2.mlstatic.com/D_NQ_NP_803646-MLB114803789761_072026-O-kit-cachecol-para-cachorro-e-gato-varios-tamanhos-e-cores.webp",
+        "data": "2027-02-20",
+        "horario": "09:00 às 13:00",
+        "local": "Centro de Apoio Comunitário",
+        "detalhes": [
+            "Os participantes ajudarão a receber, separar e organizar os itens arrecadados.",
+            "As doações serão verificadas para garantir que estejam em condições adequadas de uso.",
+            "A campanha busca mobilizar a comunidade em torno do cuidado com animais que precisam de acolhimento."
+        ]
+    },
+    {
+        "id": 7,
+        "categoria": "Cuidados",
+        "titulo": "Dia de Enriquecimento Ambiental",
+        "chamada": "Estimular, brincar e respeitar as necessidades dos animais.",
+        "descricao": "Uma atividade para preparar brinquedos e estímulos ambientais seguros para cães e gatos acolhidos.",
+        "imagem": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=1200",
+        "data": "2027-02-27",
+        "horario": "08:30 às 11:30",
+        "local": "Espaço Parceiro de Acolhimento",
+        "detalhes": [
+            "Os voluntários poderão ajudar na preparação de brinquedos e na organização de atividades de enriquecimento ambiental.",
+            "A equipe apresentará os materiais permitidos e os cuidados necessários para evitar riscos aos animais.",
+            "Não é necessário ter experiência, mas é importante seguir as orientações dos responsáveis."
+        ]
+    },
+    {
+        "id": 8,
+        "categoria": "Conscientização",
+        "titulo": "Encontro Comunitário pela Causa Animal",
+        "chamada": "Quando a comunidade se une, a transformação acontece.",
+        "descricao": "Um encontro para aproximar moradores, voluntários e iniciativas de proteção animal.",
+        "imagem": "https://www.petz.com.br/blog/wp-content/uploads/2020/07/animais-domesticos-coelho.jpg",
+        "data": "2027-03-06",
+        "horario": "15:00 às 18:00",
+        "local": "Praça da Comunidade",
+        "detalhes": [
+            "O encontro contará com atividades informativas, troca de experiências e apresentação de iniciativas de proteção animal.",
+            "Os voluntários poderão auxiliar na recepção, organização e orientação dos participantes.",
+            "A proposta é fortalecer a participação comunitária e incentivar novas parcerias."
+        ]
+    }
+]

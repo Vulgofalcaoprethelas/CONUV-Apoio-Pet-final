@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+                
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/entrar" class="botao-login">Entrar</a>
+
+        </div>
+    </header>
+
+    <main class="pagina-autenticacao">
+
+        <section class="container area-autenticacao">
+
+            <div class="apresentacao-autenticacao">
+
+                <span class="subtitulo">Faça parte dessa causa</span>
+
+                <h1>Um novo começo pode começar com você.</h1>
+
+                <p>
+                    Crie sua conta no Apoio Pet e acompanhe oportunidades
+                    de adoção, participe de ações voluntárias e ajude
+                    a transformar a vida de animais.
+                </p>
+
+            </div>
+
+            <div class="cartao-autenticacao">
+
+                <div class="abas-autenticacao">
+
+                    <button type="button" id="aba-entrar" class="aba ativa">
+                        Entrar
+                    </button>
+
+                    <button type="button" id="aba-cadastro" class="aba">
+                        Criar conta
+                    </button>
+
+                </div>
+
+                <!-- FORMULÁRIO DE LOGIN -->
+
+                <form id="form-login" class="formulario-autenticacao">
+
+                    <h2>Bem-vindo de volta!</h2>
+
+                    <p>Acesse sua conta para continuar.</p>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="email-login">E-mail</label>
+
+                        <input type="email" id="email-login" placeholder="Digite seu e-mail" required>
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="senha-login">Senha</label>
+
+                        <input type="password" id="senha-login" placeholder="Digite sua senha" required>
+
+                        <a href="/recuperar-senha" class="link-esqueci-senha">
+                            Esqueci minha senha
+                        </a>
+
+                    </div>
+
+                    <button type="submit" class="botao-autenticacao">
+                        Entrar na minha conta
+                    </button>
+
+                    <p id="mensagem-login" class="mensagem-formulario"></p>
+
+                </form>
+
+                <!-- FORMULÁRIO DE CADASTRO -->
+
+                <form id="form-cadastro" class="formulario-autenticacao oculto">
+
+                    <h2>Crie sua conta</h2>
+
+                    <p>Preencha seus dados para participar.</p>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="nome-cadastro">Nome completo</label>
+
+                        <input type="text" id="nome-cadastro" placeholder="Digite seu nome" maxlength="120" required>
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="email-cadastro">E-mail</label>
+
+                        <input type="email" id="email-cadastro" placeholder="Digite seu e-mail" maxlength="150"
+                            required>
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="telefone-cadastro">Telefone</label>
+
+                        <input type="tel" id="telefone-cadastro" placeholder="(00) 00000-0000" maxlength="20">
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="senha-cadastro">Senha</label>
+
+                        <input type="password" id="senha-cadastro" placeholder="Crie uma senha" required>
+
+                    </div>
+
+                    <button type="submit" class="botao-autenticacao">
+                        Criar minha conta
+                    </button>
+
+                    <p id="mensagem-cadastro" class="mensagem-formulario"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container">
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+            <p>Conectando animais a novos lares.</p>
+        </div>
+
+    </footer>
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/entrar.js"></script>
+
+</body>
+
+</html>

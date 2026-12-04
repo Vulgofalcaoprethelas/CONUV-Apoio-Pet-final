@@ -1,0 +1,133 @@
+
+[
+    {
+        "id": 1,
+        "categoria": "Saúde animal",
+        "titulo": "Vacinação: um gesto de amor e proteção",
+        "chamada": "A prevenção começa com a informação.",
+        "subtitulo": "Manter a vacinação em dia é uma das principais formas de proteger a saúde dos animais.",
+        "imagem": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=1200",
+        "conteudo": [
+            "A vacinação é fundamental para proteger cães e gatos contra diversas doenças infecciosas. Além de contribuir para a saúde individual, ela também ajuda a reduzir a circulação de agentes causadores de doenças entre os animais.",
+            "O protocolo de vacinação deve ser definido por um médico-veterinário, considerando fatores como espécie, idade, histórico de saúde e estilo de vida do animal. Filhotes, adultos e animais idosos podem apresentar necessidades diferentes.",
+            "Manter a carteira de vacinação atualizada e respeitar os reforços recomendados são atitudes importantes para garantir uma vida mais saudável e segura."
+        ]
+    },
+    {
+        "id": 2,
+        "categoria": "Adoção responsável",
+        "titulo": "Adotar é assumir um compromisso para a vida",
+        "chamada": "Um novo lar também representa uma nova responsabilidade.",
+        "subtitulo": "A adoção vai muito além de oferecer abrigo: envolve cuidado, tempo e responsabilidade.",
+        "imagem": "https://imgs.jusbr.com/publications/images/567036b2e879526ce2880cf4db85c3ac",
+        "conteudo": [
+            "Adotar um animal é uma decisão que deve ser tomada com consciência. Cães e gatos precisam de alimentação adequada, atendimento veterinário, higiene, segurança e atenção diária.",
+            "Antes da adoção, é importante avaliar a rotina da família, o espaço disponível e as condições financeiras para manter os cuidados necessários. Também é essencial que todos os moradores estejam de acordo com a chegada do novo integrante.",
+            "A adoção responsável significa compreender que o animal não é um objeto ou um presente passageiro, mas um ser vivo que dependerá de seus responsáveis durante toda a vida."
+        ]
+    },
+    {
+        "id": 3,
+        "categoria": "Bem-estar animal",
+        "titulo": "O que significa oferecer qualidade de vida aos animais?",
+        "chamada": "Bem-estar envolve saúde, segurança e respeito.",
+        "subtitulo": "Garantir qualidade de vida exige atenção às necessidades físicas e comportamentais de cada animal.",
+        "imagem": "https://www.camarasjc.sp.gov.br/arquivo/thumb/noticias/0b7d61a2b613f6cf27ba_1080x720_0_0.jpg",
+        "conteudo": [
+            "O bem-estar animal está relacionado às condições físicas e emocionais em que um animal vive. Isso inclui alimentação adequada, água limpa, abrigo confortável, prevenção de doenças e possibilidade de expressar comportamentos naturais.",
+            "Passeios, brincadeiras, enriquecimento ambiental e interação positiva ajudam a estimular os animais e tornam a rotina mais saudável. As atividades devem respeitar a espécie, a idade e as características individuais.",
+            "Observar mudanças de comportamento, apetite e disposição também é importante. Esses sinais podem indicar desconforto, estresse ou problemas de saúde que precisam de atenção."
+        ]
+    },
+    {
+        "id": 4,
+        "categoria": "Zoonoses",
+        "titulo": "Zoonoses: quando a saúde animal e humana se encontram",
+        "chamada": "Cuidar dos animais também é cuidar da saúde coletiva.",
+        "subtitulo": "Conhecer as doenças transmissíveis entre animais e seres humanos ajuda na prevenção.",
+        "imagem": "https://images.unsplash.com/photo-1551717743-49959800b1f6?w=1200",
+        "conteudo": [
+            "Zoonoses são doenças ou infecções que podem ser transmitidas naturalmente entre animais e seres humanos. Elas podem ser causadas por vírus, bactérias, parasitas e outros agentes.",
+            "A prevenção envolve vacinação quando indicada, controle de parasitas, higiene dos ambientes, manejo adequado dos animais e acompanhamento veterinário. Também é importante seguir as orientações das autoridades de saúde.",
+            "Ao encontrar um animal doente ou com comportamento incomum, evite a automedicação e procure orientação profissional. A informação correta é uma ferramenta essencial para proteger toda a comunidade."
+        ]
+    },
+    {
+        "id": 5,
+        "categoria": "Abandono e maus-tratos",
+        "titulo": "Abandono animal: um problema que envolve toda a sociedade",
+        "chamada": "Animais não são descartáveis.",
+        "subtitulo": "O abandono coloca vidas em risco e exige conscientização e responsabilidade coletiva.",
+        "imagem": "https://st.depositphotos.com/1594920/61617/i/450/depositphotos_616179324-stock-photo-cat-dog-together-looking-camera.jpg",
+        "conteudo": [
+            "O abandono de animais é um problema social que provoca sofrimento e expõe cães e gatos a fome, doenças, acidentes, violência e reprodução descontrolada.",
+            "A decisão de acolher um animal deve considerar as responsabilidades envolvidas. Mudanças de endereço, dificuldades financeiras ou alterações na rotina precisam ser enfrentadas com planejamento, buscando alternativas responsáveis quando necessário.",
+            "A comunidade pode contribuir denunciando situações de maus-tratos às autoridades competentes, apoiando organizações de proteção e incentivando a adoção responsável."
+        ]
+    },
+    {
+        "id": 6,
+        "categoria": "Proteção animal",
+        "titulo": "Como ajudar animais em situação de vulnerabilidade?",
+        "chamada": "Toda atitude responsável pode fazer diferença.",
+        "subtitulo": "A proteção animal também acontece por meio de pequenas ações comunitárias.",
+        "imagem": "https://media.istockphoto.com/id/1795133707/pt/foto/pet-owner-stroking-his-old-cat-and-dog-together.jpg?s=612x612&w=0&k=20&c=3rjI6DdgBfgdHEyFJ8GoorhKV27G1RiYraPHgo3yoO0=",
+        "conteudo": [
+            "A proteção animal não depende exclusivamente de grandes organizações. Pessoas, famílias, instituições e comunidades podem colaborar de diferentes maneiras para melhorar a vida de animais em situação de vulnerabilidade.",
+            "Apoiar campanhas de adoção, divulgar animais que procuram um lar, contribuir com doações responsáveis e oferecer trabalho voluntário são algumas possibilidades.",
+            "Também é importante compartilhar informações verificadas e orientar outras pessoas sobre cuidados, prevenção de doenças e responsabilidade. A transformação acontece quando a sociedade participa."
+        ]
+    },
+    {
+        "id": 7,
+        "categoria": "Saúde animal",
+        "titulo": "A importância da castração para a saúde e o controle populacional",
+        "chamada": "Prevenção também significa planejamento.",
+        "subtitulo": "A castração pode trazer benefícios individuais e contribuir para reduzir a reprodução não planejada.",
+        "imagem": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1200",
+        "conteudo": [
+            "A castração é um procedimento cirúrgico que impede a reprodução. Quando realizada com avaliação e acompanhamento veterinário, pode trazer benefícios à saúde de cães e gatos, dependendo de fatores individuais.",
+            "O procedimento também é uma das estratégias utilizadas para contribuir com o controle populacional e reduzir o nascimento de animais que podem acabar em situação de abandono.",
+            "A idade adequada e os cuidados antes e depois da cirurgia devem ser discutidos com um médico-veterinário, que poderá avaliar as condições específicas de cada animal."
+        ]
+    },
+    {
+        "id": 8,
+        "categoria": "Adoção responsável",
+        "titulo": "Adaptação do animal ao novo lar: respeite o tempo dele",
+        "chamada": "Todo começo precisa de paciência e acolhimento.",
+        "subtitulo": "A chegada a um novo ambiente pode exigir tempo, tranquilidade e compreensão.",
+        "imagem": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1200",
+        "conteudo": [
+            "A adaptação após a adoção pode ser diferente para cada animal. Alguns exploram o ambiente rapidamente, enquanto outros precisam de mais tempo para se sentir seguros.",
+            "Preparar um espaço tranquilo, oferecer água, alimentação e um local confortável para descanso são cuidados importantes. Evite forçar interações e permita que o animal se aproxime no próprio ritmo.",
+            "Uma rotina previsível, interações positivas e acompanhamento profissional quando necessário podem facilitar essa transição. Paciência e respeito ajudam a construir uma relação de confiança."
+        ]
+    },
+    {
+        "id": 9,
+        "categoria": "Bem-estar animal",
+        "titulo": "Enriquecimento ambiental: uma rotina mais interessante",
+        "chamada": "Estimular também é uma forma de cuidar.",
+        "subtitulo": "Atividades adequadas ajudam a reduzir o tédio e estimulam comportamentos naturais.",
+        "imagem": "https://blog.decohouse.com.br/wp-content/uploads/2019/10/photo-1548767797-d8c844163c4c-1024x683.jpeg",
+        "conteudo": [
+            "O enriquecimento ambiental consiste em oferecer estímulos que tornam o ambiente mais interessante e adequado às necessidades dos animais. Ele pode envolver atividades físicas, desafios mentais, exploração de cheiros e interação social.",
+            "Brinquedos seguros, brincadeiras de procura por alimento e passeios apropriados são exemplos de atividades que podem enriquecer a rotina. Para gatos, arranhadores, esconderijos e locais elevados também podem ser importantes.",
+            "As atividades devem respeitar as características de cada animal e não oferecer riscos. A variedade de estímulos contribui para uma rotina mais ativa e interessante."
+        ]
+    },
+    {
+        "id": 10,
+        "categoria": "Proteção animal",
+        "titulo": "O papel das ONGs e dos voluntários na proteção animal",
+        "chamada": "A união de pessoas transforma realidades.",
+        "subtitulo": "Organizações e voluntários ajudam a construir redes de cuidado e proteção.",
+        "imagem": "https://tudosobreanimais.com.br/assets/images/2021/03/02/diamante-gould.webp",
+        "conteudo": [
+            "Organizações de proteção animal e grupos de voluntários desempenham um papel importante no acolhimento, tratamento, divulgação e encaminhamento de animais para adoção.",
+            "Essas iniciativas frequentemente dependem de doações, parcerias e trabalho voluntário. A colaboração pode envolver cuidados diretos, transporte, divulgação, organização de campanhas e apoio administrativo.",
+            "Fortalecer redes de proteção significa reconhecer que o cuidado com os animais é uma responsabilidade compartilhada entre cidadãos, instituições e poder público."
+        ]
+    }
+]

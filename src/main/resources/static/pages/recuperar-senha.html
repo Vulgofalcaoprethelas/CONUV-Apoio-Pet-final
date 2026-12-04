@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperar senha | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+               
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/entrar" class="botao-login">Entrar</a>
+
+        </div>
+    </header>
+
+    <main class="pagina-autenticacao">
+
+        <section class="container area-autenticacao">
+
+            <div class="apresentacao-autenticacao">
+
+                <span class="subtitulo">Estamos aqui para ajudar</span>
+
+                <h1>Não se preocupe, sempre existe um novo começo.</h1>
+
+                <p>
+                    Esqueceu sua senha? Informe o e-mail cadastrado
+                    e escolha uma nova senha para voltar a participar
+                    das ações do Apoio Pet.
+                </p>
+
+            </div>
+
+            <div class="cartao-autenticacao">
+
+                <form id="form-recuperar-senha" class="formulario-autenticacao">
+
+                    <h2>Recuperar senha</h2>
+
+                    <p>Preencha os campos abaixo para redefinir sua senha.</p>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="email-recuperacao">E-mail cadastrado</label>
+
+                        <input
+                            type="email"
+                            id="email-recuperacao"
+                            placeholder="Digite seu e-mail"
+                            maxlength="150"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="nova-senha">Nova senha</label>
+
+                        <input
+                            type="password"
+                            id="nova-senha"
+                            placeholder="Digite sua nova senha"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="campo-autenticacao">
+
+                        <label for="confirmar-senha">Confirmar nova senha</label>
+
+                        <input
+                            type="password"
+                            id="confirmar-senha"
+                            placeholder="Digite novamente sua senha"
+                            required
+                        >
+
+                    </div>
+
+                    <button type="submit" class="botao-autenticacao">
+                        Alterar minha senha
+                    </button>
+
+                    <p id="mensagem-recuperacao" class="mensagem-formulario"></p>
+
+                    <a href="/entrar" class="link-esqueci-senha">
+                        Voltar para o login
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container">
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+            <p>Conectando animais a novos lares.</p>
+        </div>
+
+    </footer>
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/recuperar-senha.js"></script>
+
+</body>
+
+</html>

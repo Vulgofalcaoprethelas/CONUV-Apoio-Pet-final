@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animais para Adoção | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+               
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/entrar" class="botao-login">Entrar</a>
+
+        </div>
+    </header>
+
+
+    <main>
+        <section class="titulo-pagina">
+            <div class="container">
+                <span class="subtitulo">Encontre um novo amigo</span>
+                <h1>Animais para adoção</h1>
+                <p>
+                    Conheça os animais que estão esperando por uma família.
+                    Talvez seu novo melhor amigo esteja aqui!
+                </p>
+            </div>
+        </section>
+
+        <section class="catalogo">
+            <div class="container">
+
+                <div class="filtros-animais">
+                    <div class="campo-filtro">
+                        <label for="filtro-especie">Espécie</label>
+                        <select id="filtro-especie">
+                            <option value="">Todas</option>
+                            <option value="Cachorro">Cachorro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="filtro-porte">Porte</label>
+                        <select id="filtro-porte">
+                            <option value="">Todos</option>
+                            <option value="Pequeno">Pequeno</option>
+                            <option value="Médio">Médio</option>
+                            <option value="Grande">Grande</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="filtro-sexo">Sexo</label>
+                        <select id="filtro-sexo">
+                            <option value="">Todos</option>
+                            <option value="Fêmea">Fêmea</option>
+                            <option value="Macho">Macho</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="cabecalho-resultados">
+                    <h2>Conheça nossos animais</h2>
+                    <span id="quantidade-animais"></span>
+                </div>
+
+                <div id="lista-animais" class="lista-animais">
+                    <p class="mensagem-carregamento">
+                        Carregando animais...
+                    </p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+            <p>Conectando animais a novos lares.</p>
+        </div>
+    </footer>
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/animais.js"></script>
+
+</body>
+
+</html>

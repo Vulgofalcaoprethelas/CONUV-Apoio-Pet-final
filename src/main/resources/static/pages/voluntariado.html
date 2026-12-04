@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voluntariado | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+                
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado" class="ativo">Voluntariado</a>
+            </nav>
+
+            <a href="/minha-conta" class="botao-login">Minha conta</a>
+
+        </div>
+    </header>
+
+
+    <main class="pagina-voluntariado">
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="voluntariado-banner">
+
+            <div class="container voluntariado-banner-conteudo">
+
+                <div class="voluntariado-banner-texto">
+
+                    <span class="voluntariado-etiqueta">
+                        APOIO PET • FAÇA PARTE
+                    </span>
+
+                    <h1>
+                        Seu tempo pode
+                        <span>transformar vidas.</span>
+                    </h1>
+
+                    <p>
+                        Existem muitas formas de ajudar. Participe de
+                        eventos, conheça pessoas que compartilham do
+                        mesmo propósito e contribua para um futuro
+                        melhor para os animais.
+                    </p>
+
+                    <a href="#eventos-voluntariado"
+                        class="botao-publicar">
+                        Encontrar eventos →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APRESENTAÇÃO -->
+        <section class="voluntariado-apresentacao container">
+
+            <div>
+
+                <span class="voluntariado-etiqueta">
+                    JUNTOS PELA PROTEÇÃO ANIMAL
+                </span>
+
+                <h2>
+                    Fazer a diferença começa com uma atitude.
+                </h2>
+
+            </div>
+
+            <p>
+                O voluntariado é uma oportunidade de transformar
+                boas intenções em ações concretas. Escolha uma
+                atividade que combine com sua disponibilidade
+                e participe dessa rede de cuidado.
+            </p>
+
+        </section>
+
+
+        <!-- COMO FUNCIONA -->
+        <section class="voluntariado-como-funciona">
+
+            <div class="container">
+
+                <div class="voluntariado-titulo-secao">
+
+                    <span class="voluntariado-etiqueta">
+                        É SIMPLES PARTICIPAR
+                    </span>
+
+                    <h2>Como funciona?</h2>
+
+                </div>
+
+
+                <div class="voluntariado-etapas">
+
+                    <article class="voluntariado-etapa">
+
+                        <span class="voluntariado-etapa-numero">01</span>
+
+                        <h3>Encontre um evento</h3>
+
+                        <p>
+                            Explore as atividades disponíveis e
+                            encontre uma oportunidade interessante.
+                        </p>
+
+                    </article>
+
+
+                    <article class="voluntariado-etapa">
+
+                        <span class="voluntariado-etapa-numero">02</span>
+
+                        <h3>Faça sua inscrição</h3>
+
+                        <p>
+                            Confira a data, o horário e o local.
+                            Depois, solicite sua participação.
+                        </p>
+
+                    </article>
+
+
+                    <article class="voluntariado-etapa">
+
+                        <span class="voluntariado-etapa-numero">03</span>
+
+                        <h3>Participe da ação</h3>
+
+                        <p>
+                            Acompanhe a confirmação da inscrição
+                            e prepare-se para fazer a diferença.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EVENTOS -->
+        <section class="voluntariado-eventos container"
+            id="eventos-voluntariado">
+
+            <div class="voluntariado-cabecalho-eventos">
+
+                <div>
+
+                    <span class="voluntariado-etiqueta">
+                        OPORTUNIDADES DE PARTICIPAÇÃO
+                    </span>
+
+                    <h2>Encontre seu próximo evento</h2>
+
+                    <p>
+                        Descubra as ações disponíveis e escolha
+                        como deseja contribuir.
+                    </p>
+
+                </div>
+
+                <span id="quantidade-eventos">
+                    Carregando eventos...
+                </span>
+
+            </div>
+
+
+            <!-- FILTROS -->
+            <div class="voluntariado-filtros"
+                id="filtros-eventos">
+
+                <button
+                    type="button"
+                    class="voluntariado-filtro ativo"
+                    data-categoria="Todos">
+                    Todos
+                </button>
+
+            </div>
+
+
+            <!-- CARDS DINÂMICOS -->
+            <div
+                class="voluntariado-grid"
+                id="lista-eventos">
+
+            </div>
+
+
+            <p
+                id="mensagem-eventos"
+                class="mensagem-formulario"
+                role="status"
+                aria-live="polite">
+            </p>
+
+        </section>
+
+
+       
+        <!-- MINHAS INSCRIÇÕES -->
+        <section class="voluntariado-minhas-inscricoes" id="secao-minhas-inscricoes"
+    hidden>
+
+            <div class="container">
+
+                <div class="voluntariado-inscricoes-cabecalho">
+
+                    <div>
+
+                        <h2>Minha jornada voluntária</h2>
+
+                        <p>
+                            Acompanhe suas próximas atividades e relembre
+                            as ações das quais você já fez parte.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- PRÓXIMOS EVENTOS -->
+                <div class="voluntariado-grupo-inscricoes">
+
+                    <div class="voluntariado-subtitulo-inscricoes">
+
+                        <div>
+                            <span class="voluntariado-etiqueta">
+                                SUA AGENDA
+                            </span>
+
+                            <h3>Próximos eventos</h3>
+                        </div>
+
+                        <span class="voluntariado-contador" id="contador-proximos">
+                            0 eventos
+                        </span>
+
+                    </div>
+
+                    <div
+                        id="lista-proximos-eventos"
+                        class="voluntariado-lista-inscricoes">
+                    </div>
+
+                </div>
+
+                <!-- HISTÓRICO -->
+                <div class="voluntariado-grupo-inscricoes voluntariado-grupo-historico">
+
+                    <div class="voluntariado-subtitulo-inscricoes">
+
+                        <div>
+                            <span class="voluntariado-etiqueta">
+                                SUA TRAJETÓRIA
+                            </span>
+
+                            <h3>Histórico de participações</h3>
+                        </div>
+
+                        <span class="voluntariado-contador" id="contador-historico">
+                            0 registros
+                        </span>
+
+                    </div>
+
+                    <div
+                        id="lista-historico-inscricoes"
+                        class="voluntariado-lista-inscricoes">
+                    </div>
+
+                </div>
+
+                <p
+                    id="mensagem-inscricoes"
+                    class="mensagem-formulario"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL DE EVENTO -->
+    <div
+        class="voluntariado-modal"
+        id="modal-evento"
+        aria-hidden="true">
+
+        <div
+            class="voluntariado-modal-conteudo"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-evento-titulo">
+
+            <button
+                type="button"
+                class="voluntariado-modal-fechar"
+                id="fechar-modal-evento"
+                aria-label="Fechar detalhes do evento">
+                ×
+            </button>
+
+
+            <div class="voluntariado-modal-imagem">
+
+                <img
+                    id="modal-evento-imagem"
+                    src=""
+                    alt="">
+
+            </div>
+
+
+            <div class="voluntariado-modal-texto">
+
+                <span
+                    id="modal-evento-categoria"
+                    class="voluntariado-etiqueta">
+                </span>
+
+                <h2 id="modal-evento-titulo"></h2>
+
+                <p id="modal-evento-descricao"></p>
+
+
+                <div class="voluntariado-modal-informacoes">
+
+                    <div>
+                        <strong>Data</strong>
+                        <span id="modal-evento-data"></span>
+                    </div>
+
+                    <div>
+                        <strong>Horário</strong>
+                        <span id="modal-evento-horario"></span>
+                    </div>
+
+                    <div>
+                        <strong>Local</strong>
+                        <span id="modal-evento-local"></span>
+                    </div>
+
+                </div>
+
+
+                <div class="voluntariado-modal-detalhes">
+
+                    <h3>Sobre esta atividade</h3>
+
+                    <div id="modal-evento-detalhes"></div>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="botao-publicar"
+                    id="botao-inscrever-evento">
+                    Quero participar
+                </button>
+
+                <p
+                    id="mensagem-modal-evento"
+                    class="mensagem-formulario"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+
+            <p>Conectando animais a novos lares.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/voluntariado.js"></script>
+
+</body>
+
+</html>

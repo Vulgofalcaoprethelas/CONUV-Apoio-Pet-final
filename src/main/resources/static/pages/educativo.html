@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Educação | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+                
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo" class="ativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/minha-conta" class="botao-login">Minha conta</a>
+
+        </div>
+    </header>
+
+
+    <main class="pagina-educativa">
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="educativo-banner">
+
+            <div class="container educativo-banner-conteudo">
+
+                <div class="educativo-banner-texto">
+
+                    <span class="educativo-etiqueta">
+                        APOIO PET • CONHECIMENTO
+                    </span>
+
+                    <h1>
+                        Informação que transforma.
+                        <span>Cuidado que protege.</span>
+                    </h1>
+
+                    <p>
+                        Conhecimento, conscientização e respeito
+                        por todas as formas de vida. Descubra como
+                        pequenas atitudes podem transformar a vida
+                        dos animais.
+                    </p>
+
+                    <a href="#biblioteca-educativa" class="botao-publicar">
+                        Explorar conteúdos →
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="educativo-biblioteca container"
+            id="biblioteca-educativa">
+
+            <div class="educativo-cabecalho-secao">
+
+                <div>
+                    <span class="educativo-etiqueta">
+                        LEITURA E CONSCIENTIZAÇÃO
+                    </span>
+
+                    <h2>Explore nossos conteúdos</h2>
+                </div>
+
+                <p id="quantidade-conteudos">
+                    Carregando conteúdos...
+                </p>
+
+            </div>
+
+
+            <div class="educativo-categorias" id="filtros-categorias">
+
+                <button
+                    type="button"
+                    class="educativo-filtro ativo"
+                    data-categoria="Todos">
+                    Todos
+                </button>
+
+            </div>
+
+
+            <!-- OS CARDS SERÃO CRIADOS PELO JAVASCRIPT -->
+            <div
+                class="educativo-grid"
+                id="lista-conteudos">
+
+            </div>
+
+
+            <p
+                id="mensagem-educativo"
+                class="mensagem-formulario"
+                role="status"
+                aria-live="polite">
+            </p>
+
+        </section>
+
+
+        <!-- CHAMADA FINAL -->
+        <section class="educativo-chamada">
+
+            <div class="container educativo-chamada-conteudo">
+
+                <div>
+                    
+
+                    <h2>
+                        O conhecimento é o primeiro passo
+                        para transformar realidades.
+                    </h2>
+
+                    <p>
+                        Compartilhe informações, incentive a
+                        responsabilidade e ajude a construir
+                        um futuro melhor para os animais.
+                    </p>
+                </div>
+
+                <a href="/voluntariado" class="botao-publicar">
+                    Faça parte dessa mudança →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL DE CONTEÚDO -->
+    <div
+        class="educativo-modal"
+        id="modal-educativo"
+        aria-hidden="true">
+
+        <div
+            class="educativo-modal-conteudo"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-titulo">
+
+            <button
+                type="button"
+                class="educativo-modal-fechar"
+                id="fechar-modal-educativo"
+                aria-label="Fechar conteúdo">
+                ×
+            </button>
+
+            <div class="educativo-modal-imagem">
+                <img
+                    id="modal-imagem"
+                    src=""
+                    alt="">
+            </div>
+
+            <div class="educativo-modal-texto">
+
+                <span
+                    id="modal-categoria"
+                    class="educativo-etiqueta">
+                </span>
+
+                <h2 id="modal-titulo"></h2>
+
+                <h3 id="modal-subtitulo"></h3>
+
+                <div
+                    id="modal-conteudo-texto"
+                    class="educativo-modal-paragrafos">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+
+            <p>Conectando animais a novos lares.</p>
+
+        </div>
+    </footer>
+
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/educativo.js"></script>
+
+</body>
+</html>

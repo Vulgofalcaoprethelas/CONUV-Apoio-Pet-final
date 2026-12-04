@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalhes da Solicitação | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+                
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/entrar" class="botao-login">Entrar</a>
+
+        </div>
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-solicitacao">
+
+        <section class="container solicitacao-container">
+
+            <!-- INTRODUÇÃO -->
+            <div class="solicitacao-introducao">
+
+                <span class="subtitulo">ACOMPANHE O PROCESSO DE ADOÇÃO</span>
+
+                <h1>Detalhes da solicitação</h1>
+
+                <p>
+                    Conheça melhor a pessoa interessada e analise
+                    a solicitação de adoção com atenção.
+                </p>
+
+            </div>
+
+
+            <!-- CARTÃO PRINCIPAL -->
+            <div class="cartao-solicitacao">
+
+                <!-- CARREGAMENTO E ERROS -->
+                <div id="carregamento-solicitacao">
+                    <p>Carregando os detalhes da solicitação...</p>
+                </div>
+
+
+                <!-- DADOS DA SOLICITAÇÃO -->
+                <div id="conteudo-solicitacao" hidden>
+
+                    <!-- STATUS -->
+                    <div class="solicitacao-status-area">
+
+                        <div>
+                            <span class="solicitacao-legenda">
+                                STATUS DA SOLICITAÇÃO
+                            </span>
+
+                            <span id="status-solicitacao" class="solicitacao-status">
+                                Pendente
+                            </span>
+                        </div>
+
+                        <span id="data-solicitacao" class="solicitacao-data">
+                        </span>
+
+                    </div>
+
+
+                    <div class="divisor-conta"></div>
+
+
+                    <!-- ANIMAL -->
+                    <section class="solicitacao-secao">
+
+                        <span class="subtitulo">
+                            O ANIMAL
+                        </span>
+
+                        <div class="solicitacao-animal">
+
+                            <img id="foto-animal-solicitacao" src="https://placehold.co/500x400?text=Foto+indisponivel"
+                                alt="Foto do animal">
+
+                            <div class="solicitacao-animal-info">
+
+                                <h2 id="nome-animal-solicitacao">
+                                    Nome do animal
+                                </h2>
+
+                                <p>
+                                    <strong>Espécie:</strong>
+                                    <span id="especie-animal-solicitacao"></span>
+                                </p>
+
+                                <p>
+                                    <strong>Raça:</strong>
+                                    <span id="raca-animal-solicitacao"></span>
+                                </p>
+
+                                <p>
+                                    <strong>Idade:</strong>
+                                    <span id="idade-animal-solicitacao"></span>
+                                </p>
+
+                                <p>
+                                    <strong>Porte:</strong>
+                                    <span id="porte-animal-solicitacao"></span>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <div class="divisor-conta"></div>
+
+
+                    <!-- INTERESSADO -->
+                    <section class="solicitacao-secao">
+
+                        <span class="subtitulo">
+                            QUEM DESEJA ADOTAR
+                        </span>
+
+                        <div class="solicitacao-pessoa">
+
+                            <div class="solicitacao-pessoa-icone">
+                                👤
+                            </div>
+
+                            <div>
+
+                                <h2 id="nome-interessado">
+                                    Nome do interessado
+                                </h2>
+
+                                <p>
+                                    <strong>E-mail:</strong>
+                                    <span id="email-interessado"></span>
+                                </p>
+
+                                <p>
+                                    <strong>Telefone:</strong>
+                                    <span id="telefone-interessado"></span>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <div class="divisor-conta"></div>
+
+
+                    <!-- MENSAGEM -->
+                    <section class="solicitacao-secao">
+
+                        <span class="subtitulo">
+                            MENSAGEM ENVIADA
+                        </span>
+
+                        <div class="solicitacao-mensagem">
+                            <p id="mensagem-interessado"></p>
+                        </div>
+
+                    </section>
+
+
+                    <!-- AÇÕES -->
+                    <section id="acoes-solicitacao" class="solicitacao-acoes">
+
+                        <h2>O que deseja fazer?</h2>
+
+                        <p>
+                            Analise as informações antes de tomar
+                            uma decisão sobre esta solicitação.
+                        </p>
+
+                        <div class="solicitacao-botoes">
+
+                            <button type="button" id="botao-recusar-solicitacao" class="botao-recusar">
+                                Recusar solicitação
+                            </button>
+
+                            <button type="button" id="botao-aceitar-solicitacao" class="botao-aceitar">
+                                Aceitar solicitação
+                            </button>
+
+                        </div>
+
+                        <p id="mensagem-acao-solicitacao" class="mensagem-formulario" hidden>
+                        </p>
+
+                    </section>
+
+                </div>
+
+
+                <!-- MENSAGEM DE ERRO -->
+                <div id="erro-solicitacao" class="mensagem-formulario erro" hidden>
+                </div>
+
+
+                <!-- VOLTAR -->
+                <div class="solicitacao-voltar">
+                    <a href="/notificacoes" class="botao-secundario">
+                        ← Voltar às notificações
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <div>
+
+                <a href="/" class="logo logo-rodape">
+                   
+                    <span>Apoio <strong>Pet</strong></span>
+                </a>
+
+                <p>
+                    Conectando pessoas, promovendo cuidado
+                    e transformando vidas.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="rodape-final">
+            <p>
+                © 2026 Apoio Pet. Projeto acadêmico de
+                conscientização e proteção animal.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/js/sessao.js"></script>
+    <script src="/js/solicitacao-adocao.js"></script>
+
+</body>
+
+</html>

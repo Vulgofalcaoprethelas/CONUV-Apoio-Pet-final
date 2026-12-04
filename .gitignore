@@ -1,0 +1,17 @@
+
+# Arquivos gerados pelo Maven
+/target/
+
+# Arquivos do VS Code
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+s3_public_access.txt
+index_antigo.html
+style.css

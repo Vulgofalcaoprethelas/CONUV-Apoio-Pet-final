@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Publicar animal | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+               
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/minha-conta" class="botao-login">Minha conta</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="publicar-pagina">
+
+            <div class="container">
+
+                <a href="/animais" class="publicar-voltar">
+                    ← Voltar para os animais
+                </a>
+
+                <div class="publicar-introducao">
+                    <span class="publicar-etiqueta">UM NOVO COMEÇO</span>
+
+                    <h1>Ajude um animal a encontrar um lar. 💚</h1>
+
+                    <p>
+                        Conte um pouco sobre esse bichinho.
+                        Cada informação pode ajudar alguém a encontrar
+                        seu novo melhor amigo.
+                    </p>
+                </div>
+
+                <div class="publicar-layout">
+
+                    <form id="form-publicar-animal" class="form-publicar">
+
+                        <section class="form-grupo">
+
+                            <div class="form-titulo">
+                                <span>01</span>
+
+                                <div>
+                                    <h2>Sobre o animal</h2>
+                                    <p>Vamos conhecer esse amiguinho?</p>
+                                </div>
+                            </div>
+
+                            <div class="form-campo">
+                                <label for="nome">Nome do animal *</label>
+
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    maxlength="120"
+                                    placeholder="Ex.: Mel"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-grade">
+
+                                <div class="form-campo">
+                                    <label for="especie">Espécie *</label>
+
+                                    <select id="especie" name="especie" required>
+                                        <option value="">Selecione</option>
+                                        <option value="Cachorro">Cachorro</option>
+                                        <option value="Gato">Gato</option>
+                                        <option value="Outro">Outro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-campo">
+                                    <label for="raca">Raça</label>
+
+                                    <input
+                                        type="text"
+                                        id="raca"
+                                        name="raca"
+                                        maxlength="80"
+                                        placeholder="Ex.: Vira-lata"
+                                    >
+                                </div>
+
+                                <div class="form-campo">
+                                    <label for="idade">Idade aproximada</label>
+
+                                    <input
+                                        type="text"
+                                        id="idade"
+                                        name="idade"
+                                        maxlength="40"
+                                        placeholder="Ex.: 2 anos ou 6 meses"
+                                    >
+                                </div>
+
+                                <div class="form-campo">
+                                    <label for="sexo">Sexo</label>
+
+                                    <select id="sexo" name="sexo">
+                                        <option value="">Não informado</option>
+                                        <option value="Macho">Macho</option>
+                                        <option value="Fêmea">Fêmea</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-campo">
+                                    <label for="porte">Porte</label>
+
+                                    <select id="porte" name="porte">
+                                        <option value="">Não informado</option>
+                                        <option value="Pequeno">Pequeno</option>
+                                        <option value="Médio">Médio</option>
+                                        <option value="Grande">Grande</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                        <section class="form-grupo">
+
+                            <div class="form-titulo">
+                                <span>02</span>
+
+                                <div>
+                                    <h2>Saúde e cuidados</h2>
+                                    <p>Essas informações ajudam os futuros tutores.</p>
+                                </div>
+                            </div>
+
+                            <div class="form-campo">
+                                <label for="vacinado">O animal está vacinado?</label>
+
+                                <select id="vacinado" name="vacinado">
+                                    <option value="">Não sei informar</option>
+                                    <option value="true">Sim</option>
+                                    <option value="false">Não</option>
+                                </select>
+                            </div>
+
+                            <div class="form-campo">
+                                <label for="castrado">O animal está castrado?</label>
+
+                                <select id="castrado" name="castrado">
+                                    <option value="">Não sei informar</option>
+                                    <option value="true">Sim</option>
+                                    <option value="false">Não</option>
+                                </select>
+                            </div>
+
+                        </section>
+
+                        <section class="form-grupo">
+
+                            <div class="form-titulo">
+                                <span>03</span>
+
+                                <div>
+                                    <h2>Apresente esse bichinho</h2>
+                                    <p>Uma boa foto e uma descrição fazem diferença!</p>
+                                </div>
+                            </div>
+
+                            <div class="form-campo">
+                                <label for="foto">Link da foto</label>
+
+                                <input
+                                    type="url"
+                                    id="foto"
+                                    name="foto"
+                                    maxlength="500"
+                                    placeholder="https://exemplo.com/foto.jpg"
+                                >
+
+                                <small>
+                                    Cole o endereço de uma imagem acessível pela internet.
+                                </small>
+                            </div>
+
+                            <div id="preview-foto-container" class="preview-foto-container">
+                                <img
+                                    id="preview-foto"
+                                    src="https://placehold.co/700x400?text=Foto+do+animal"
+                                    alt="Prévia da foto do animal"
+                                >
+                            </div>
+
+                            <div class="form-campo">
+                                <label for="descricao">Descrição do animal *</label>
+
+                                <textarea
+                                    id="descricao"
+                                    name="descricao"
+                                    rows="6"
+                                    placeholder="Conte como ele é, seu comportamento, suas características e tudo que possa ajudar alguém a conhecê-lo melhor..."
+                                    required
+                                ></textarea>
+                            </div>
+
+                        </section>
+
+                        <div id="mensagem-formulario" class="mensagem-formulario" role="status" aria-live="polite"></div>
+
+                        <div class="form-acoes">
+
+                            <a href="/animais" class="botao-cancelar">
+                                Cancelar
+                            </a>
+
+                            <button type="submit" id="botao-publicar" class="botao-publicar">
+                                Publicar animal <span>→</span>
+                            </button>
+
+                        </div>
+
+                        <p class="form-observacao">
+                            * Campos obrigatórios.
+                        </p>
+
+                    </form>
+
+                    <aside class="publicar-lateral">
+
+                        <div class="publicar-dica">
+                            <span>💚</span>
+
+                            <h3>Uma publicação especial</h3>
+
+                            <p>
+                                Quanto mais informações verdadeiras você compartilhar,
+                                mais fácil será para alguém conhecer e se interessar
+                                por esse animal.
+                            </p>
+                        </div>
+
+                        <div class="publicar-dica">
+                            <span>📸</span>
+
+                            <h3>Capriche na foto</h3>
+
+                            <p>
+                                Prefira imagens nítidas, com boa iluminação,
+                                que mostrem bem o animal.
+                            </p>
+                        </div>
+
+                        <div class="publicar-dica">
+                            <span>🤝</span>
+
+                            <h3>Seja responsável</h3>
+
+                            <p>
+                                Informe apenas dados que você conhece.
+                                Se não souber alguma informação, deixe-a
+                                como não informada.
+                            </p>
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 Apoio Pet. Todos os direitos reservados.</p>
+            <p>Conectando animais a novos lares.</p>
+        </div>
+    </footer>
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/publicar-animal.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Conta | Apoio Pet</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="/" class="logo">
+             
+                <span>Apoio <strong>Pet</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="/">Início</a>
+                <a href="/animais">Adote</a>
+                <a href="/educativo">Educação</a>
+                <a href="/voluntariado">Voluntariado</a>
+            </nav>
+
+            <a href="/entrar" class="botao-login">Entrar</a>
+
+        </div>
+    </header>
+
+    <main class="pagina-minha-conta">
+
+        <section class="container conta-container">
+
+            <div class="conta-introducao">
+                <span class="subtitulo">SEU ESPAÇO NO APOIO PET</span>
+                <h1>Minha conta</h1>
+                <p>
+                    Aqui você pode consultar e atualizar suas informações
+                    pessoais.
+                </p>
+            </div>
+
+            <div class="cartao-conta">
+
+                <div class="conta-perfil">
+                    <div class="perfil-icone">🐾</div>
+
+                    <div>
+                        <h2 id="nome-exibido">Carregando...</h2>
+                        <p>Minha conta Apoio Pet</p>
+                    </div>
+                </div>
+
+                <div class="divisor-conta"></div>
+
+                <form id="form-minha-conta">
+
+                    <h3>Informações pessoais</h3>
+
+                    <div class="campo-conta">
+                        <label for="nome">Nome completo</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            maxlength="120"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-conta">
+                        <label for="email">E-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            maxlength="150"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-conta">
+                        <label for="telefone">Telefone</label>
+                        <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            maxlength="20"
+                        >
+                    </div>
+
+                    <div class="divisor-conta"></div>
+
+                    <h3>Alterar senha</h3>
+
+                    <p class="ajuda-senha">
+                        Deixe os campos abaixo vazios se não quiser
+                        alterar sua senha.
+                    </p>
+
+                    <div class="campo-conta">
+                        <label for="senha">Nova senha</label>
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            autocomplete="new-password"
+                            placeholder="Digite sua nova senha"
+                        >
+                    </div>
+
+                    <div class="campo-conta">
+                        <label for="confirmar-senha">Confirmar nova senha</label>
+                        <input
+                            type="password"
+                            id="confirmar-senha"
+                            name="confirmar-senha"
+                            autocomplete="new-password"
+                            placeholder="Digite novamente a nova senha"
+                        >
+                    </div>
+
+                    <div id="mensagem-conta" class="mensagem-formulario"></div>
+
+                    <div class="botoes-conta">
+
+                        <a href="/" class="botao-secundario">
+                            Cancelar
+                        </a>
+
+                        <button
+                            type="submit"
+                            class="botao-principal"
+                            id="botao-salvar-conta"
+                        >
+                            Salvar alterações
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+
+            <div>
+                <a href="/" class="logo logo-rodape">
+                    
+                    <span>Apoio <strong>Pet</strong></span>
+                </a>
+
+                <p>
+                    Conectando pessoas, promovendo cuidado
+                    e transformando vidas.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="rodape-final">
+            <p>© 2026 Apoio Pet. Projeto acadêmico de conscientização e proteção animal.</p>
+        </div>
+    </footer>
+
+    <script src="/js/sessao.js"></script>
+    <script src="/js/minha-conta.js"></script>
+
+</body>
+</html>
