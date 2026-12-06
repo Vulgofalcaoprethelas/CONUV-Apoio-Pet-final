@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+ <rect width="800" height="600" fill="#eef5ee"/>
+ <circle cx="400" cy="285" r="112" fill="#dcebdd"/>
+ <g fill="#2c694a">
+  <ellipse cx="350" cy="256" rx="31" ry="43" transform="rotate(-28 350 256)"/>
+  <ellipse cx="405" cy="238" rx="31" ry="43" transform="rotate(-8 405 238)"/>
+  <ellipse cx="459" cy="258" rx="31" ry="43" transform="rotate(25 459 258)"/>
+  <path d="M400 286 C360 286 333 319 344 353 C356 390 392 404 400 403 C414 402 448 389 460 354 C472 319 441 286 400 286Z"/>
+ </g>
+ <text x="400" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="600" fill="#315b43">Apoio Pet</text>
+ <text x="400" y="508" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#64786a">Imagem não disponível</text>
+</svg>

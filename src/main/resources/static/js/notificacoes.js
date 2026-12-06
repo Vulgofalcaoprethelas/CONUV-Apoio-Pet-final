@@ -99,7 +99,7 @@ async function carregarNotificacoes() {
             const nomeInteressado = interessado.nome || "Usuário";
 
             const fotoAnimal =
-                animal.foto || "/images/animal-placeholder.png";
+                animal.foto || "/images/animal-placeholder.svg";
 
             const data = solicitacao.dataSolicitacao
                 ? new Date(solicitacao.dataSolicitacao).toLocaleString("pt-BR")
@@ -239,7 +239,7 @@ async function carregarMinhasSolicitacoes() {
                 animal.nome || animal.raca || animal.especie || "Animal";
 
             const fotoAnimal =
-                animal.foto || "/images/animal-placeholder.png";
+                animal.foto || "/images/animal-placeholder.svg";
 
             const data = solicitacao.dataSolicitacao
                 ? new Date(solicitacao.dataSolicitacao).toLocaleString("pt-BR")
@@ -341,7 +341,7 @@ function configurarImagem(cartao) {
     const imagem = cartao.querySelector(".foto-notificacao");
 
     imagem.addEventListener("error", () => {
-        imagem.src = "/images/animal-placeholder.png";
+        imagem.src = "/images/animal-placeholder.svg";
     }, { once: true });
 }
 

@@ -120,12 +120,12 @@ function preencherDados(solicitacao) {
         animal.porte || "Não informado";
 
     fotoAnimal.src =
-        animal.foto || "/images/animal-placeholder.png";
+        animal.foto || "/images/animal-placeholder.svg";
 
     fotoAnimal.alt = nomeAnimal.textContent;
 
     fotoAnimal.onerror = () => {
-        fotoAnimal.src = "/images/animal-placeholder.png";
+        fotoAnimal.src = "/images/animal-placeholder.svg";
     };
 
     // Dados da pessoa interessada
