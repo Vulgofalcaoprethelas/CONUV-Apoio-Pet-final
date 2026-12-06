@@ -1,4 +1,3 @@
-
 const API_NOTIFICACOES = "/api/solicitacoes-adocao/recebidas";
 const API_MINHAS_SOLICITACOES = "/api/solicitacoes-adocao/minhas";
 const API_MARCAR_VISUALIZADAS = "/api/solicitacoes-adocao/visualizadas";
@@ -265,7 +264,7 @@ async function carregarMinhasSolicitacoes() {
                     <div class="notificacao-topo">
                         <h3>${escaparHTML(nomeAnimal)}</h3>
 
-                       <span class="notificacao-status ${classeStatus(solicitacao.status)}">
+                        <span class="notificacao-status ${classeStatus(solicitacao.status)}">
                             ${escaparHTML(status)}
                         </span>
                     </div>
@@ -285,23 +284,10 @@ async function carregarMinhasSolicitacoes() {
                         ${escaparHTML(observacao)}
                     </p>
 
-                    <button
-                        type="button"
-                        class="botao-notificacao"
-                        data-id="${Number(solicitacao.idSolicitacaoAdocao)}"
-                    >
-                        Acompanhar solicitação
-                    </button>
-
                 </div>
             `;
 
             configurarImagem(cartao);
-
-            cartao.querySelector(".botao-notificacao")
-                .addEventListener("click", () => {
-                    visualizarSolicitacao(solicitacao.idSolicitacaoAdocao);
-                });
 
             listaMinhasSolicitacoes.appendChild(cartao);
         });
