@@ -13,7 +13,8 @@ async function configurarCabecalho() {
 
         const respostaSessao = await fetch(`${API_SESSAO_USUARIOS}/sessao`, {
             method: "GET",
-            credentials: "same-origin"
+            credentials: "same-origin",
+            cache: "no-store"
         });
 
         if (!respostaSessao.ok) return;

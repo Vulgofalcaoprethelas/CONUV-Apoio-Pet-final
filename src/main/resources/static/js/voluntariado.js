@@ -199,6 +199,8 @@ async function carregarMinhasInscricoes() {
     try {
 
         const resposta = await fetch(API_VOLUNTARIADOS, {
+            method:"GET",
+            credentials: "same-origin",
             cache: "no-store"
         });
 

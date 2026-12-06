@@ -15,3 +15,5 @@ Thumbs.db
 s3_public_access.txt
 index_antigo.html
 style.css
+
+src/main/resources/static/img/
