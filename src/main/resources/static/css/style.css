@@ -309,3 +309,553 @@ input::placeholder, textarea::placeholder { color: #9aa69d; }
   .modal-adocao-conteudo, .educativo-modal-conteudo, .voluntariado-modal-conteudo { padding: 24px 18px; }
   .cabecalho-resultados { align-items: flex-start; flex-direction: column; }
 }
+
+/* Ajustes visuais das páginas Educativo e Voluntariado */
+
+/* Cards educativos */
+.educativo-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 17px;
+    box-shadow: var(--sombra);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.educativo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(26, 58, 42, .13);
+}
+
+.educativo-card:focus-within {
+    outline: 3px solid rgba(36, 98, 71, .18);
+    outline-offset: 3px;
+}
+
+.educativo-card > img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: var(--menta);
+}
+
+.educativo-card-categoria {
+    align-self: flex-start;
+    margin: 18px 20px 0;
+    padding: 5px 11px;
+    color: var(--verde);
+    background: var(--verde-claro);
+    border-radius: 999px;
+    font-size: .76rem;
+    font-weight: 750;
+}
+
+.educativo-card h3 {
+    margin: 11px 20px 0;
+    color: var(--verde-escuro);
+    font-size: 1.12rem;
+    line-height: 1.35;
+}
+
+.educativo-card p {
+    flex: 1;
+    margin: 9px 20px 0;
+    color: var(--muted);
+    font-size: .93rem;
+    line-height: 1.55;
+}
+
+.educativo-card-link {
+    align-self: flex-start;
+    margin: 18px 20px 20px;
+    padding: 10px 16px;
+    color: #fff;
+    background: var(--verde);
+    border: 0;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.educativo-card-link:hover {
+    color: #fff;
+    background: var(--verde-escuro);
+    transform: translateY(-1px);
+}
+
+/* Cards de voluntariado */
+.card-evento {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card-evento:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(26, 58, 42, .13);
+}
+
+.card-evento-imagem {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: var(--menta);
+}
+
+.card-evento-conteudo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.card-evento-categoria,
+.card-minha-inscricao-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    color: var(--verde);
+    background: var(--verde-claro);
+    border-radius: 999px;
+    font-size: .76rem;
+    font-weight: 750;
+}
+
+.card-evento-data {
+    color: var(--muted);
+    font-size: .82rem;
+    font-weight: 650;
+}
+
+.card-evento-conteudo h3 {
+    margin: 0;
+    color: var(--verde-escuro);
+    font-size: 1.12rem;
+    line-height: 1.35;
+}
+
+.card-evento-conteudo p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .93rem;
+    line-height: 1.55;
+}
+
+.card-evento-informacoes {
+    display: grid;
+    gap: 6px;
+    width: 100%;
+    margin-top: 4px;
+    padding: 12px 13px;
+    color: var(--muted);
+    background: var(--menta);
+    border-radius: 11px;
+    font-size: .84rem;
+}
+
+.botao-ver-evento {
+    margin-top: auto;
+    padding: 10px 15px;
+    color: #fff;
+    background: var(--verde);
+    border: 0;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.botao-ver-evento:hover {
+    color: #fff;
+    background: var(--verde-escuro);
+}
+
+.evento-inscrito {
+    padding: 5px 10px;
+    color: #236447;
+    background: #e9f5ec;
+    border-radius: 999px;
+    font-size: .78rem;
+    font-weight: 750;
+}
+
+/* Conteúdo dos modais */
+body.modal-aberto {
+    overflow: hidden;
+}
+
+.educativo-modal-conteudo,
+.voluntariado-modal-conteudo {
+    width: min(640px, 100%);
+    max-height: 88vh;
+    padding: 24px;
+}
+
+.educativo-modal-imagem,
+.voluntariado-modal-imagem {
+    width: 100%;
+    height: 230px;
+    max-height: none;
+    overflow: hidden;
+    background: var(--menta);
+    border-radius: 14px;
+}
+
+.educativo-modal-imagem img,
+.voluntariado-modal-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.educativo-modal-texto,
+.voluntariado-modal-texto {
+    padding-top: 18px;
+}
+
+.educativo-modal-texto h2,
+.voluntariado-modal-texto h2 {
+    margin: 8px 42px 10px 0;
+    color: var(--verde-escuro);
+    font-size: 1.55rem;
+    line-height: 1.25;
+}
+
+.educativo-modal-texto h3,
+.voluntariado-modal-texto h3 {
+    margin: 14px 0 8px;
+    color: var(--verde-escuro);
+    font-size: 1.04rem;
+}
+
+.educativo-modal-texto p,
+.voluntariado-modal-texto p {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: .96rem;
+    line-height: 1.65;
+}
+
+.voluntariado-modal-informacoes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.voluntariado-modal-informacoes > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    padding: 12px;
+    background: var(--menta);
+    border: 1px solid var(--borda);
+    border-radius: 11px;
+}
+
+.voluntariado-modal-informacoes strong {
+    color: var(--verde-escuro);
+    font-size: .82rem;
+}
+
+.voluntariado-modal-informacoes span {
+    color: var(--muted);
+    font-size: .85rem;
+    overflow-wrap: anywhere;
+}
+
+.voluntariado-modal-detalhes {
+    margin: 16px 0;
+}
+
+.voluntariado-modal-detalhes ul {
+    padding-left: 20px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.voluntariado-modal-texto > .botao-publicar {
+    margin-top: 8px;
+}
+
+@media (max-width: 650px) {
+    .educativo-card > img,
+    .card-evento-imagem {
+        height: 175px;
+    }
+
+    .educativo-modal-conteudo,
+    .voluntariado-modal-conteudo {
+        padding: 18px;
+    }
+
+    .educativo-modal-imagem,
+    .voluntariado-modal-imagem {
+        height: 185px;
+    }
+
+    .educativo-modal-texto h2,
+    .voluntariado-modal-texto h2 {
+        font-size: 1.3rem;
+    }
+
+    .voluntariado-modal-informacoes {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ajustes finais das páginas Educativo e Voluntariado */
+
+/* Filtros de categoria */
+.educativo-categorias,
+.voluntariado-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 26px;
+    padding: 14px 16px;
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+}
+
+.educativo-categorias .educativo-filtro,
+.voluntariado-filtros .voluntariado-filtro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    margin: 0;
+    padding: 9px 18px;
+    color: var(--verde-escuro);
+    background: var(--menta);
+    border: 1px solid #d5e2d7;
+    border-radius: 999px;
+    font: inherit;
+    font-size: .92rem;
+    font-weight: 600;
+    line-height: 1.35;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.educativo-categorias .educativo-filtro:hover,
+.voluntariado-filtros .voluntariado-filtro:hover {
+    color: var(--verde-escuro);
+    background: var(--verde-claro);
+    border-color: var(--verde);
+}
+
+.educativo-categorias .educativo-filtro.ativo,
+.voluntariado-filtros .voluntariado-filtro.ativo {
+    color: #fff;
+    background: var(--verde);
+    border-color: var(--verde);
+}
+
+.educativo-categorias .educativo-filtro:focus-visible,
+.voluntariado-filtros .voluntariado-filtro:focus-visible {
+    outline: 3px solid rgba(36, 98, 71, .22);
+    outline-offset: 2px;
+}
+
+/* Menu da conta do usuário */
+.area-usuario {
+    position: relative;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+}
+
+.botao-usuario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 42px;
+    max-width: 230px;
+    padding: 9px 15px;
+    color: #fff;
+    background: var(--verde);
+    border: 1px solid var(--verde);
+    border-radius: 999px;
+    font: inherit;
+    font-size: .9rem;
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.botao-usuario:hover {
+    color: #fff;
+    background: var(--verde-escuro);
+    border-color: var(--verde-escuro);
+    transform: translateY(-1px);
+}
+
+.botao-usuario span:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.seta-menu {
+    flex: 0 0 auto;
+    font-size: .75rem;
+    transition: transform .2s ease;
+}
+
+.botao-usuario[aria-expanded="true"] .seta-menu {
+    transform: rotate(180deg);
+}
+
+.menu-usuario {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: min(250px, calc(100vw - 32px));
+    padding: 8px;
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    box-shadow: 0 16px 38px rgba(20, 48, 34, .16);
+}
+
+.menu-usuario.oculto {
+    display: none !important;
+}
+
+.menu-usuario a,
+.menu-usuario button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 42px;
+    margin: 0;
+    padding: 10px 12px;
+    color: var(--texto);
+    background: transparent;
+    border: 0;
+    border-radius: 9px;
+    font: inherit;
+    font-size: .9rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color .18s ease, background .18s ease;
+}
+
+.menu-usuario a:hover,
+.menu-usuario button:hover {
+    color: var(--verde-escuro);
+    background: var(--menta);
+}
+
+.menu-usuario .link-notificacoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.indicador-notificacao {
+    display: none;
+    flex: 0 0 8px;
+    width: 8px;
+    height: 8px;
+    background: var(--laranja);
+    border-radius: 50%;
+}
+
+.indicador-notificacao.ativo {
+    display: inline-block;
+    box-shadow: 0 0 0 3px rgba(217, 135, 101, .16);
+}
+
+.menu-usuario button.opcao-perigo {
+    margin-top: 4px;
+    padding-top: 12px;
+    color: #a04439;
+    border-top: 1px solid var(--borda);
+    border-radius: 0 0 9px 9px;
+}
+
+.menu-usuario button.opcao-perigo:hover {
+    color: #8c3028;
+    background: #fff1ee;
+}
+
+/* Rodapé simples das páginas internas.
+   O rodapé principal da página inicial usa .rodape-conteudo e fica intacto. */
+.rodape > .container:not(.rodape-conteudo) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 82px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.rodape > .container:not(.rodape-conteudo) p {
+    max-width: none;
+    margin: 0;
+    color: #dce8df;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 650px) {
+    .educativo-categorias,
+    .voluntariado-filtros {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .educativo-categorias .educativo-filtro,
+    .voluntariado-filtros .voluntariado-filtro {
+        padding: 8px 14px;
+        font-size: .86rem;
+    }
+
+    .botao-usuario {
+        max-width: 190px;
+        min-height: 40px;
+        padding: 8px 12px;
+        font-size: .84rem;
+    }
+
+    .menu-usuario {
+        top: calc(100% + 8px);
+    }
+
+    .rodape > .container:not(.rodape-conteudo) {
+        min-height: 0;
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        text-align: center;
+    }
+}
